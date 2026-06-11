@@ -1,10 +1,9 @@
-# 👋 ¡Hola! Soy [XelzyTweaks]
+# 👋 ¡Hola! Soy XelzyTweaks
 
 ## 🚀 Sobre mí
 Soy un desarrollador apasionado por la tecnología y la optimización de equipos. Me gusta aprender cosas nuevas y mejorar continuamente mis habilidades.
 
-- 💻 Actualmente trabajando en: [XelzyTweaks]
-- 🎯 Objetivo: [Dar un gran servicio a mis espectadores]
+- 🎯 Objetivo: Dar un gran servicio a mis espectadores
 
 ---
 
